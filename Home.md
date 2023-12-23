@@ -1,4 +1,4 @@
-Welcome to the developer guide for the official WordPress plugin that connects ThriveDesk with WordPress. This guide provides details on building and releasing the plugin to wp.org. [Helpdesk for WordPress](https://www.thrivedesk.com/wordpress/)
+Welcome to the developer guide for the official WordPress plugin that connects ThriveDesk with WordPress. This guide provides details on building and releasing the plugin to wp.org.
 
 ## Deploy plugin to WordPress.org
 This plugin utilizes the [Plugin Deploy Action](https://github.com/10up/action-wordpress-plugin-deploy) to automate deployment on WP.org. Here's the process:
@@ -43,3 +43,11 @@ Ensure that the plugin readme and assets are up-to-date:
 We use [10up wordpress plugin readme/asset update action](https://github.com/10up/action-wordpress-plugin-asset-update) for this.
 
 Push changes to the master branch, and assets will automatically be updated on WP.org. Remember to update the `master` branch with changes from the `develop` branch first.
+
+## Integrations
+- [Helpdesk for WordPress](https://www.thrivedesk.com/wordpress/)
+- [Helpdesk for WooCommerce](https://www.thrivedesk.com/woocommerce/)
+- [SureCart](https://help.thrivedesk.com/en/surecart-integration)
+- [Freemius](https://help.thrivedesk.com/en/freemius-integration)
+- [Easy Digital Downloads](https://help.thrivedesk.com/en/edd-integration)
+- [and more...](https://www.thrivedesk.com/integrations/)
