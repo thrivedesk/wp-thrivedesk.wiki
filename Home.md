@@ -40,4 +40,6 @@ Ensure that the plugin readme and assets are up-to-date:
 - `ASSETS_DIR` - Defaults to `.wordpress-org`. Replace existing files with new ones.
 - `Readme` - Defaults to `readme.txt`. Update all content here.
 
+We use [10up wordpress plugin readme/asset update action](https://github.com/10up/action-wordpress-plugin-asset-update) for this.
+
 Push changes to the master branch, and assets will automatically be updated on WP.org. Remember to update the `master` branch with changes from the `develop` branch first.
